@@ -6,9 +6,10 @@ function Navbar() {
       <Link to='/home' className="text-xl font-bold">Farmácia</Link>
 
       <div className="flex space-x-6">
-        <a href="/" className="hover:underline">Home</a>
-        <a href="/categorias" className="hover:underline">Categorias</a>
-        <a href="/contato" className="hover:underline">Contato</a>
+        <Link to="/" className="hover:underline">Home</Link>
+        <Link to="/categorias" className="hover:underline">Categorias</Link>
+        <Link to='/cadastrarCategoria' className='hover:underline'>Cadastrar Categoria</Link>
+        <Link to="/contato" className="hover:underline">Contato</Link>
       </div>
     </nav>
   )
